@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DreamProperty Karachi | Leads Dashboard</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <header class="dashboard-header">
+    <div class="container header-inner">
+      <div class="brand-block">
+        <div class="brand-mark">DP</div>
+        <div>
+          <h1>DreamProperty Karachi</h1>
+          <p>Leads Dashboard</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <a href="index.html" class="ghost-btn">Open Website</a>
+        <button id="refreshBtn" class="primary-btn">Refresh</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container dashboard-main">
+    <section class="summary-grid">
+      <div class="summary-card">
+        <span>Total Leads</span>
+        <strong id="totalLeads">0</strong>
+      </div>
+
+      <div class="summary-card">
+        <span>New Leads</span>
+        <strong id="newLeads">0</strong>
+      </div>
+
+      <div class="summary-card">
+        <span>Source</span>
+        <strong>Real Estate</strong>
+      </div>
+    </section>
+
+    <section class="toolbar-card">
+      <div class="toolbar-top">
+        <div>
+          <h2>All Leads</h2>
+          <p>Search, review, and update lead status</p>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search by name, phone, area, interest, or status"
+        />
+      </div>
+    </section>
+
+    <section id="loadingBox" class="message-box">Loading leads...</section>
+    <section id="errorBox" class="message-box error-box"></section>
+    <section id="emptyBox" class="message-box" style="display:none;">
+      No leads found.
+    </section>
+
+    <section id="leadsList" class="leads-grid"></section>
+  </main>
+</body>
+<script type="module" src="admin.js"></script>
+</html>

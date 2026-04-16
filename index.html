@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DreamProperty Karachi | Premium Property Deals in Karachi</title>
+  <meta
+    name="description"
+    content="Find premium property in Karachi with clear, trusted guidance. Explore DHA Karachi, Bahria Town, Clifton, Gulshan, Scheme 33, and more."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <p>Premium property guidance for serious buyers and investors</p>
+      <a href="tel:+923001234567">Call: +92 319 0367965</a>
+    </div>
+  </div>
+
+  <header class="hero" id="home">
+    <nav class="navbar container" id="navbar">
+      <div class="brand">
+        <span class="brand-mark">DP</span>
+        <span class="brand-text">DreamProperty Karachi</span>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#featured">Featured</a></li>
+        <li><a href="#areas">Areas</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="admin.html">Dashboard</a></li>
+        <li><a href="#contact" class="nav-cta">Get Consultation</a></li>
+      </ul>
+    </nav>
+
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="eyebrow">Premium Property Deals in Karachi</span>
+        <h1>Find Premium Property in Karachi With Clear, Trusted Guidance</h1>
+        <p>
+          We help serious buyers and investors discover premium plots, villas,
+          apartments, and commercial opportunities in DHA Karachi, Bahria Town,
+          Clifton, Gulshan, Scheme 33, and other high-demand Karachi locations.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Book Consultation</a>
+          <a
+            class="btn btn-secondary"
+            href="https://wa.me/923001234567?text=Hello%20I%20am%20interested%20in%20premium%20property%20options"
+            target="_blank"
+            rel="noopener"
+          >
+            WhatsApp Now
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong class="counter" data-target="500">0</strong>
+            <span>Clients Guided</span>
+          </div>
+          <div class="stat-item">
+            <strong class="counter" data-target="50">0</strong>
+            <span>Property Options</span>
+          </div>
+          <div class="stat-item">
+            <strong class="counter" data-target="10">0</strong>
+            <span>Years Experience</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-form-card">
+        <h2>Request Property Options</h2>
+        <p>
+          Tell us your budget and preferred area, and we will shortlist suitable
+          options for you.
+        </p>
+
+        <form id="leadForm" class="lead-form" novalidate>
+          <div class="field-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" />
+            <small class="error" id="nameError"></small>
+          </div>
+
+          <div class="field-group">
+            <label for="phone">Phone / WhatsApp</label>
+            <input type="tel" id="phone" name="phone" placeholder="03XXXXXXXXX" />
+            <small class="error" id="phoneError"></small>
+          </div>
+
+          <div class="field-group">
+            <label for="interest">Property Type</label>
+            <select id="interest" name="interest">
+              <option value="">Select property type</option>
+              <option value="Luxury Villa">Luxury Villa</option>
+              <option value="Apartment">Apartment</option>
+              <option value="Residential Plot">Residential Plot</option>
+              <option value="Commercial">Commercial</option>
+              <option value="Investment">Investment</option>
+            </select>
+            <small class="error" id="interestError"></small>
+          </div>
+
+          <div class="field-group">
+            <label for="location">Preferred Area</label>
+            <select id="location" name="location">
+              <option value="">Select area</option>
+              <option value="DHA Karachi">DHA Karachi</option>
+              <option value="Bahria Town Karachi">Bahria Town Karachi</option>
+              <option value="Clifton">Clifton</option>
+              <option value="Gulshan">Gulshan</option>
+              <option value="Scheme 33">Scheme 33</option>
+              <option value="Other">Other</option>
+            </select>
+            <small class="error" id="locationError"></small>
+          </div>
+
+          <div class="field-group">
+            <label for="budget">Budget Range</label>
+            <input type="text" id="budget" name="budget" placeholder="e.g. 2 Crore - 5 Crore" />
+          </div>
+
+          <div class="field-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us what you are looking for"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary form-btn" id="submitBtn">
+            Submit Inquiry
+          </button>
+
+          <p class="form-note">We will contact you by phone or WhatsApp.</p>
+          <p id="formSuccess" class="success-message"></p>
+          <p id="formGeneralError" class="general-error"></p>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <section class="highlight-section">
+    <div class="container highlight-grid">
+      <div class="highlight-card">
+        <h3>Verified Deals</h3>
+        <p>Relevant options instead of random listings.</p>
+      </div>
+      <div class="highlight-card">
+        <h3>Area Expertise</h3>
+        <p>Guidance based on budget, demand, and buyer goals.</p>
+      </div>
+      <div class="highlight-card">
+        <h3>Fast Communication</h3>
+        <p>Quick follow-up for serious buyers and investors.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="featured">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Featured Listings</span>
+        <h2>Featured Property Categories</h2>
+        <p>Explore premium property options for family living and investment.</p>
+      </div>
+
+      <div class="featured-grid">
+        <article class="property-card property-card-large">
+          <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1000&q=80" alt="Luxury villa" />
+          <div class="property-body">
+            <span class="badge">Luxury Villa</span>
+            <h3>Premium Villas</h3>
+            <p>Spacious homes in secure communities with strong lifestyle and resale value.</p>
+          </div>
+        </article>
+
+        <article class="property-card">
+          <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1000&q=80" alt="Apartment" />
+          <div class="property-body">
+            <span class="badge">Apartment</span>
+            <h3>Modern Apartments</h3>
+            <p>Well-located apartments for comfortable living and rental potential.</p>
+          </div>
+        </article>
+
+        <article class="property-card">
+          <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1000&q=80" alt="Plot" />
+          <div class="property-body">
+            <span class="badge">Investment</span>
+            <h3>High-Potential Plots</h3>
+            <p>Plots in growth areas for buyers looking for long-term value.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="areas">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Popular Areas</span>
+        <h2>Top Karachi Locations</h2>
+        <p>Areas selected based on demand, lifestyle, and market interest.</p>
+      </div>
+
+      <div class="area-filter" id="areaFilter">
+        <button class="filter-pill active" data-filter="all" type="button">All</button>
+        <button class="filter-pill" data-filter="dha karachi" type="button">DHA Karachi</button>
+        <button class="filter-pill" data-filter="bahria town" type="button">Bahria Town</button>
+        <button class="filter-pill" data-filter="clifton" type="button">Clifton</button>
+        <button class="filter-pill" data-filter="gulshan" type="button">Gulshan</button>
+        <button class="filter-pill" data-filter="scheme 33" type="button">Scheme 33</button>
+      </div>
+
+      <div class="areas-grid" id="areasGrid">
+        <div class="area-card" data-area="dha karachi">
+          <h3>DHA Karachi</h3>
+          <p>Premium residential communities with strong resale and lifestyle value.</p>
+        </div>
+
+        <div class="area-card" data-area="bahria town">
+          <h3>Bahria Town Karachi</h3>
+          <p>Family-friendly master-planned environment with varied opportunities.</p>
+        </div>
+
+        <div class="area-card" data-area="clifton">
+          <h3>Clifton</h3>
+          <p>Prestige location with strong residential and commercial attraction.</p>
+        </div>
+
+        <div class="area-card" data-area="gulshan">
+          <h3>Gulshan</h3>
+          <p>Strong residential demand with practical living and city access.</p>
+        </div>
+
+        <div class="area-card" data-area="scheme 33">
+          <h3>Scheme 33</h3>
+          <p>Growing area for buyers looking for affordability and future value.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1000&q=80" alt="Real estate consultant" />
+      </div>
+
+      <div class="about-content">
+        <span class="section-tag">About Us</span>
+        <h2>Property Guidance With Better Clarity</h2>
+        <p>
+          Buying property can become confusing when the market is full of mixed information.
+          We simplify the process by understanding your requirement, budget, and area preference.
+        </p>
+        <p>
+          Whether you are buying for family use or investment, we focus on relevant options,
+          clear communication, and faster follow-up.
+        </p>
+
+        <div class="about-points">
+          <div class="about-point">Requirement-based property shortlisting</div>
+          <div class="about-point">Area-focused guidance for buyers and investors</div>
+          <div class="about-point">Quick support through call and WhatsApp</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="process">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">How It Works</span>
+        <h2>How Our Process Works</h2>
+      </div>
+
+      <div class="process-grid">
+        <div class="process-card">
+          <div class="process-number">1</div>
+          <h3>Share Your Requirement</h3>
+          <p>Tell us what type of property you need, your preferred area, and budget range.</p>
+        </div>
+        <div class="process-card">
+          <div class="process-number">2</div>
+          <h3>Receive Suitable Options</h3>
+          <p>We shortlist relevant options instead of wasting your time with random listings.</p>
+        </div>
+        <div class="process-card">
+          <div class="process-number">3</div>
+          <h3>Discuss and Move Forward</h3>
+          <p>We connect by phone or WhatsApp and help you take the next step with clarity.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="container cta-band-inner">
+      <div>
+        <span class="section-tag light">Luxury Consultation</span>
+        <h2>Need Better Property Suggestions?</h2>
+        <p>Talk to us and get property options matched to your budget and location preference.</p>
+      </div>
+      <a
+        class="btn btn-light"
+        href="https://wa.me/923001234567?text=Hello%20I%20need%20premium%20property%20guidance"
+        target="_blank"
+        rel="noopener"
+      >
+        Talk on WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Client Reviews</span>
+        <h2>What Clients Say</h2>
+      </div>
+
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <p>“They shared relevant options only and saved us a lot of time.”</p>
+          <h4>Faisal Ahmed</h4>
+          <span>Buyer, DHA Karachi</span>
+        </div>
+        <div class="testimonial-card">
+          <p>“Good guidance for investment and very responsive on WhatsApp.”</p>
+          <h4>Hina Tariq</h4>
+          <span>Investor, Karachi</span>
+        </div>
+        <div class="testimonial-card">
+          <p>“Communication was clear and the shortlisted options were useful.”</p>
+          <h4>Usman Khan</h4>
+          <span>Home Buyer, Clifton</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">FAQ</span>
+        <h2>Common Questions</h2>
+      </div>
+
+      <div class="faq-list">
+        <details>
+          <summary>Which areas do you cover?</summary>
+          <p>We mainly cover DHA Karachi, Bahria Town Karachi, Clifton, Gulshan, Scheme 33, and nearby high-demand areas.</p>
+        </details>
+        <details>
+          <summary>Can you suggest options within my budget?</summary>
+          <p>Yes. Share your budget and preferred area and we will try to suggest relevant options.</p>
+        </details>
+        <details>
+          <summary>How will you contact me?</summary>
+          <p>We usually contact through phone or WhatsApp using the number you submit in the form.</p>
+        </details>
+        <details>
+          <summary>Do you also guide investors?</summary>
+          <p>Yes. We support both family buyers and investors looking for better location-based opportunities.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact-section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-content">
+        <span class="section-tag">Contact Us</span>
+        <h2>Let’s Help You Find the Right Property</h2>
+        <p>
+          Call or WhatsApp us for a quick discussion. We will understand your requirement
+          and share suitable options based on your budget and preferred area.
+        </p>
+
+        <div class="contact-list">
+          <a href="tel:+923001234567">📞 +92 319 0367965</a>
+          <a href="mailto:info@dreamproperty.com">✉️ info@dreamproperty.com</a>
+          <a href="https://wa.me/923001234567" target="_blank" rel="noopener">💬 WhatsApp Chat</a>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <h3>Office Hours</h3>
+        <p>Monday - Saturday</p>
+        <p>10:00 AM - 7:00 PM</p>
+
+        <h3 class="space-top">Areas Covered</h3>
+        <p>DHA, Bahria Town, Clifton, Gulshan, Scheme 33, and more.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <h3>DreamProperty Karachi</h3>
+        <p>Helping buyers and investors make better property decisions in Karachi.</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#featured">Featured</a></li>
+          <li><a href="#areas">Areas</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div style="text-align:center; padding:20px;">
+  <a href="admin.html" style="color:#0f4c81; font-weight:bold;">Open Leads Dashboard</a>
+</div>
+
+      <div>
+        <h4>Contact</h4>
+        <p>+92 319 0367965</p>
+        <p>info@dreamproperty.com</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 DreamProperty Karachi. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <a
+    class="floating-whatsapp"
+    href="https://wa.me/923001234567?text=Hello%20I%20am%20interested%20in%20premium%20property%20details"
+    target="_blank"
+    rel="noopener"
+    aria-label="Chat on WhatsApp"
+  >
+    WhatsApp
+  </a>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
